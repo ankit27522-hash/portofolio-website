@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ArrowUpRight, Github, Linkedin, Mail, ExternalLink, Menu, X } from "lucide-react";
 import portraitImg from "./components/portrait.jpg";
-import seriesShelf from "./components/seriesShelfpage.png"
+import seriesShelf from "./components/seriesShelfPage.png"
 
 const NAV_LINKS = ["Work", "About", "Skills", "Contact"];
 
